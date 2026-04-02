@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+KM-202401,Heritage Damage,Standard,Classified as this category because the description explicitly mentions: heritage.,
+KM-202402,Road Damage,Standard,Classified as this category because the description explicitly mentions: broken.,
+KM-202405,Other,Standard,Category could not be definitively determined from the description alone.,NEEDS_REVIEW
+KM-202409,Pothole,Standard,Classified as this category because the description explicitly mentions: pothole.,
+KM-202410,Pothole,Standard,Classified as this category because the description explicitly mentions: pothole.,
+KM-202411,Pothole,Standard,Classified as this category because the description explicitly mentions: pothole.,
+KM-202415,Drain Blockage,Standard,Classified as this category because the description explicitly mentions: drain.,
+KM-202418,Waste,Standard,Classified as this category because the description explicitly mentions: waste.,
+KM-202421,Road Damage,Urgent,"Classified as this category because the description explicitly mentions: hospital, broken, sinking, fell.",
+KM-202422,Other,Standard,Category could not be definitively determined from the description alone.,NEEDS_REVIEW
+KM-202426,Heritage Damage,Standard,Classified as this category because the description explicitly mentions: heritage.,
+KM-202430,Other,Standard,Category could not be definitively determined from the description alone.,NEEDS_REVIEW
+KM-202434,Heritage Damage,Standard,Classified as this category because the description explicitly mentions: heritage.,
+KM-202436,Streetlight,Standard,Classified as this category because the description explicitly mentions: dark.,
+KM-202438,Heritage Damage,Standard,Classified as this category because the description explicitly mentions: heritage.,
